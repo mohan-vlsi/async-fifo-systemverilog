@@ -1,0 +1,30 @@
+# Cadence Xcelium / SimVision
+xcelium.d/
+cov_work/
+*.history
+*.shm/
+*.trn
+*.dsn
+*.vcd
+*.fsdb
+*.log.tmp
+
+# Vivado generated files
+.Xil/
+*.jou
+*.str
+*.log
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/sources_1/bd/*/ipshared/
+*.gen/
+*.Xil/
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
