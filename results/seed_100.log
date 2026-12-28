@@ -1,0 +1,525 @@
+xrun(64): 20.09-s012: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	20.09-s012: Started on Dec 19, 2026 at 16:00:24 IST
+xrun
+	-64bit
+	-sv
+	-coverage all
+	-covoverwrite
+	-access +rwc
+	-top tb_async_fifo_random
+	rtl/async_fifo_sync.sv
+	rtl/async_fifo_memory.sv
+	rtl/async_fifo.sv
+	tb/assertions/async_fifo_gray_assertions.sv
+	tb/coverage/async_fifo_coverage.sv
+	tb/tb_async_fifo_random.sv
+	+SEED=100
+	-logfile results/seed_100.log
+
+   User defined plus("+") options:
+	+SEED=100
+
+Loading snapshot worklib.tb_async_fifo_random:sv .................... Done
+SVSEED default: 1
+xmsim: *W,RNDXCELON: A newer version of the SystemVerilog constraint solver is being used which has better support for array-solving, new solve-order mechanism, and seed stability enhancements..
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /cad/XCELIUM2009/tools/xcelium/files/xmsimrc
+xcelium> run
+----------------------------------
+ FIFO RANDOM TEST STARTED
+ RANDOM SEED = 100
+----------------------------------
+
+PHASE 1: RANDOM CONCURRENT TRAFFIC
+[READ PASS] Time=219000 Data=9b
+[READ PASS] Time=247000 Data=d2
+[READ PASS] Time=289000 Data=f0
+[READ PASS] Time=303000 Data=66
+[READ PASS] Time=331000 Data=b4
+[READ PASS] Time=345000 Data=bc
+[READ PASS] Time=359000 Data=bb
+[READ PASS] Time=415000 Data=b2
+[READ PASS] Time=429000 Data=2c
+[READ PASS] Time=457000 Data=cb
+[READ PASS] Time=485000 Data=e4
+[READ PASS] Time=527000 Data=18
+[READ PASS] Time=541000 Data=f2
+[READ PASS] Time=555000 Data=e6
+[READ PASS] Time=569000 Data=e2
+[READ PASS] Time=597000 Data=4b
+[READ PASS] Time=611000 Data=c2
+[READ PASS] Time=639000 Data=17
+[READ PASS] Time=667000 Data=f6
+[READ PASS] Time=695000 Data=98
+[READ PASS] Time=765000 Data=83
+[READ PASS] Time=779000 Data=9c
+[READ PASS] Time=807000 Data=11
+[READ PASS] Time=821000 Data=d6
+[READ PASS] Time=849000 Data=c9
+[READ PASS] Time=863000 Data=79
+[READ PASS] Time=877000 Data=4f
+[READ PASS] Time=891000 Data=a1
+[READ PASS] Time=947000 Data=ee
+[READ PASS] Time=961000 Data=ea
+[READ PASS] Time=975000 Data=0c
+[READ PASS] Time=989000 Data=dd
+[READ PASS] Time=1017000 Data=4a
+[READ PASS] Time=1031000 Data=3a
+[READ PASS] Time=1045000 Data=b8
+[READ PASS] Time=1059000 Data=f5
+[READ PASS] Time=1073000 Data=ac
+[READ PASS] Time=1101000 Data=d4
+[READ PASS] Time=1157000 Data=c0
+[READ PASS] Time=1171000 Data=8b
+[READ PASS] Time=1199000 Data=b0
+[READ PASS] Time=1213000 Data=6f
+[READ PASS] Time=1241000 Data=0e
+[READ PASS] Time=1255000 Data=48
+[READ PASS] Time=1269000 Data=61
+[READ PASS] Time=1297000 Data=17
+[READ PASS] Time=1311000 Data=4c
+[READ PASS] Time=1325000 Data=14
+[READ PASS] Time=1353000 Data=0c
+[READ PASS] Time=1381000 Data=47
+[READ PASS] Time=1409000 Data=d5
+[READ PASS] Time=1423000 Data=12
+[READ PASS] Time=1437000 Data=19
+[READ PASS] Time=1479000 Data=18
+[READ PASS] Time=1507000 Data=40
+[READ PASS] Time=1521000 Data=a0
+[READ PASS] Time=1535000 Data=ad
+[READ PASS] Time=1577000 Data=3e
+[READ PASS] Time=1591000 Data=97
+[READ PASS] Time=1605000 Data=30
+[READ PASS] Time=1619000 Data=e8
+[READ PASS] Time=1633000 Data=4b
+[READ PASS] Time=1661000 Data=64
+[READ PASS] Time=1703000 Data=bc
+[READ PASS] Time=1717000 Data=b1
+[READ PASS] Time=1731000 Data=e8
+[READ PASS] Time=1745000 Data=d5
+[READ PASS] Time=1773000 Data=fd
+[READ PASS] Time=1829000 Data=a6
+[READ PASS] Time=1843000 Data=38
+[READ PASS] Time=1857000 Data=ce
+[READ PASS] Time=1871000 Data=c2
+[READ PASS] Time=1885000 Data=f6
+[READ PASS] Time=1913000 Data=89
+[READ PASS] Time=1927000 Data=5c
+[READ PASS] Time=1941000 Data=8b
+[READ PASS] Time=1969000 Data=ed
+[READ PASS] Time=1983000 Data=4f
+[READ PASS] Time=2025000 Data=8d
+[READ PASS] Time=2039000 Data=6e
+[READ PASS] Time=2067000 Data=37
+[READ PASS] Time=2081000 Data=44
+[READ PASS] Time=2123000 Data=ea
+[READ PASS] Time=2137000 Data=64
+[READ PASS] Time=2165000 Data=a5
+[READ PASS] Time=2179000 Data=37
+[READ PASS] Time=2193000 Data=71
+[READ PASS] Time=2207000 Data=5e
+[READ PASS] Time=2221000 Data=a3
+[READ PASS] Time=2235000 Data=84
+[READ PASS] Time=2291000 Data=85
+[READ PASS] Time=2305000 Data=31
+[READ PASS] Time=2375000 Data=e7
+[READ PASS] Time=2389000 Data=c1
+[READ PASS] Time=2403000 Data=7c
+[READ PASS] Time=2417000 Data=7a
+[READ PASS] Time=2445000 Data=90
+[READ PASS] Time=2459000 Data=b9
+[READ PASS] Time=2473000 Data=19
+[READ PASS] Time=2501000 Data=b9
+[READ PASS] Time=2515000 Data=89
+[READ PASS] Time=2543000 Data=d4
+[READ PASS] Time=2557000 Data=70
+[READ PASS] Time=2599000 Data=df
+[READ PASS] Time=2613000 Data=ed
+[READ PASS] Time=2627000 Data=db
+[READ PASS] Time=2641000 Data=e4
+[READ PASS] Time=2655000 Data=4a
+[READ PASS] Time=2669000 Data=a7
+[READ PASS] Time=2683000 Data=66
+[READ PASS] Time=2711000 Data=37
+[READ PASS] Time=2725000 Data=5c
+[READ PASS] Time=2781000 Data=1a
+[READ PASS] Time=2823000 Data=6f
+[READ PASS] Time=2851000 Data=86
+[READ PASS] Time=2879000 Data=6b
+[READ PASS] Time=2907000 Data=b3
+[READ PASS] Time=2921000 Data=8f
+[READ PASS] Time=2949000 Data=aa
+[READ PASS] Time=2963000 Data=96
+[READ PASS] Time=2991000 Data=1c
+[READ PASS] Time=3005000 Data=e7
+[READ PASS] Time=3019000 Data=4a
+[READ PASS] Time=3033000 Data=1b
+[READ PASS] Time=3047000 Data=6f
+[READ PASS] Time=3061000 Data=12
+[READ PASS] Time=3075000 Data=ad
+[READ PASS] Time=3103000 Data=fc
+[READ PASS] Time=3117000 Data=9f
+[READ PASS] Time=3145000 Data=d2
+[READ PASS] Time=3159000 Data=4a
+[READ PASS] Time=3173000 Data=4b
+[READ PASS] Time=3201000 Data=0c
+[READ PASS] Time=3229000 Data=6e
+[READ PASS] Time=3243000 Data=32
+[READ PASS] Time=3257000 Data=04
+[READ PASS] Time=3299000 Data=90
+[READ PASS] Time=3313000 Data=03
+[READ PASS] Time=3327000 Data=0d
+[READ PASS] Time=3383000 Data=be
+[READ PASS] Time=3397000 Data=5e
+[READ PASS] Time=3411000 Data=c5
+[READ PASS] Time=3453000 Data=fb
+[READ PASS] Time=3467000 Data=8f
+[READ PASS] Time=3481000 Data=9d
+[READ PASS] Time=3509000 Data=a9
+[READ PASS] Time=3537000 Data=52
+[READ PASS] Time=3565000 Data=15
+[READ PASS] Time=3593000 Data=e9
+[READ PASS] Time=3607000 Data=aa
+[READ PASS] Time=3621000 Data=cf
+[READ PASS] Time=3649000 Data=e0
+[READ PASS] Time=3663000 Data=35
+[READ PASS] Time=3677000 Data=aa
+[READ PASS] Time=3719000 Data=47
+[READ PASS] Time=3761000 Data=ed
+[READ PASS] Time=3775000 Data=1e
+[READ PASS] Time=3789000 Data=f8
+[READ PASS] Time=3803000 Data=ed
+[READ PASS] Time=3817000 Data=a6
+[READ PASS] Time=3845000 Data=e5
+[READ PASS] Time=3873000 Data=fb
+[READ PASS] Time=3887000 Data=20
+[READ PASS] Time=3901000 Data=66
+[READ PASS] Time=3915000 Data=ab
+[READ PASS] Time=3929000 Data=59
+[READ PASS] Time=3943000 Data=6a
+[READ PASS] Time=3957000 Data=59
+[READ PASS] Time=3985000 Data=77
+[READ PASS] Time=4013000 Data=32
+[READ PASS] Time=4027000 Data=62
+[READ PASS] Time=4041000 Data=0e
+[READ PASS] Time=4055000 Data=6a
+[READ PASS] Time=4069000 Data=f2
+[READ PASS] Time=4083000 Data=04
+[READ PASS] Time=4097000 Data=5c
+[READ PASS] Time=4111000 Data=da
+[READ PASS] Time=4125000 Data=62
+[READ PASS] Time=4153000 Data=b9
+[READ PASS] Time=4167000 Data=3e
+[READ PASS] Time=4181000 Data=f0
+[READ PASS] Time=4195000 Data=52
+[READ PASS] Time=4223000 Data=da
+[READ PASS] Time=4237000 Data=52
+[READ PASS] Time=4251000 Data=01
+[READ PASS] Time=4265000 Data=73
+[READ PASS] Time=4279000 Data=2f
+[READ PASS] Time=4293000 Data=55
+[READ PASS] Time=4307000 Data=de
+[READ PASS] Time=4363000 Data=6b
+[READ PASS] Time=4377000 Data=89
+[READ PASS] Time=4391000 Data=09
+[READ PASS] Time=4405000 Data=50
+[READ PASS] Time=4419000 Data=c9
+[READ PASS] Time=4433000 Data=17
+[READ PASS] Time=4461000 Data=bd
+[READ PASS] Time=4489000 Data=2e
+[READ PASS] Time=4545000 Data=71
+[READ PASS] Time=4587000 Data=be
+[READ PASS] Time=4643000 Data=5c
+[READ PASS] Time=4657000 Data=07
+[READ PASS] Time=4713000 Data=74
+[READ PASS] Time=4727000 Data=10
+[READ PASS] Time=4741000 Data=43
+[READ PASS] Time=4755000 Data=67
+[READ PASS] Time=4769000 Data=15
+[READ PASS] Time=4783000 Data=22
+[READ PASS] Time=4797000 Data=7b
+[READ PASS] Time=4839000 Data=80
+[READ PASS] Time=4923000 Data=7b
+[READ PASS] Time=4951000 Data=0b
+[READ PASS] Time=4965000 Data=07
+[READ PASS] Time=4979000 Data=82
+[READ PASS] Time=5007000 Data=a4
+[READ PASS] Time=5021000 Data=59
+[READ PASS] Time=5049000 Data=22
+[READ PASS] Time=5077000 Data=c4
+[READ PASS] Time=5091000 Data=37
+[READ PASS] Time=5147000 Data=5d
+[READ PASS] Time=5161000 Data=fd
+[READ PASS] Time=5189000 Data=31
+[READ PASS] Time=5203000 Data=97
+[READ PASS] Time=5231000 Data=2c
+[READ PASS] Time=5245000 Data=1e
+[READ PASS] Time=5259000 Data=4a
+[READ PASS] Time=5273000 Data=b8
+[READ PASS] Time=5343000 Data=e7
+[READ PASS] Time=5357000 Data=74
+[READ PASS] Time=5371000 Data=89
+[READ PASS] Time=5399000 Data=f4
+[READ PASS] Time=5413000 Data=bd
+[READ PASS] Time=5427000 Data=bf
+[READ PASS] Time=5441000 Data=ce
+[READ PASS] Time=5455000 Data=63
+[READ PASS] Time=5525000 Data=83
+[READ PASS] Time=5553000 Data=d7
+[READ PASS] Time=5581000 Data=f0
+[READ PASS] Time=5623000 Data=92
+[READ PASS] Time=5637000 Data=5c
+[READ PASS] Time=5651000 Data=54
+[READ PASS] Time=5679000 Data=01
+[READ PASS] Time=5693000 Data=f6
+[READ PASS] Time=5707000 Data=ac
+[READ PASS] Time=5721000 Data=98
+[READ PASS] Time=5749000 Data=28
+[READ PASS] Time=5763000 Data=10
+[READ PASS] Time=5777000 Data=fe
+[READ PASS] Time=5805000 Data=61
+[READ PASS] Time=5819000 Data=77
+[READ PASS] Time=5833000 Data=42
+[READ PASS] Time=5847000 Data=53
+[READ PASS] Time=5861000 Data=a3
+[READ PASS] Time=5875000 Data=e1
+[READ PASS] Time=5903000 Data=dd
+[READ PASS] Time=5945000 Data=09
+[READ PASS] Time=5973000 Data=e9
+[READ PASS] Time=6001000 Data=b0
+[READ PASS] Time=6015000 Data=a1
+[READ PASS] Time=6029000 Data=7d
+[READ PASS] Time=6057000 Data=0f
+[READ PASS] Time=6085000 Data=21
+[READ PASS] Time=6099000 Data=74
+[READ PASS] Time=6113000 Data=c0
+[READ PASS] Time=6141000 Data=55
+[READ PASS] Time=6155000 Data=5a
+[READ PASS] Time=6169000 Data=12
+[READ PASS] Time=6183000 Data=cc
+[READ PASS] Time=6197000 Data=03
+[READ PASS] Time=6211000 Data=db
+[READ PASS] Time=6225000 Data=2c
+[READ PASS] Time=6267000 Data=fb
+[READ PASS] Time=6309000 Data=17
+[READ PASS] Time=6323000 Data=bc
+[READ PASS] Time=6337000 Data=f2
+[READ PASS] Time=6351000 Data=6c
+[READ PASS] Time=6365000 Data=aa
+[READ PASS] Time=6379000 Data=dc
+[READ PASS] Time=6407000 Data=4a
+[READ PASS] Time=6435000 Data=0f
+[READ PASS] Time=6463000 Data=7f
+[READ PASS] Time=6477000 Data=29
+[READ PASS] Time=6491000 Data=fc
+[READ PASS] Time=6505000 Data=7c
+[READ PASS] Time=6519000 Data=11
+[READ PASS] Time=6547000 Data=50
+[READ PASS] Time=6575000 Data=e6
+[READ PASS] Time=6603000 Data=1b
+[READ PASS] Time=6617000 Data=40
+[READ PASS] Time=6631000 Data=c5
+[READ PASS] Time=6659000 Data=53
+[READ PASS] Time=6687000 Data=48
+[READ PASS] Time=6701000 Data=3e
+[READ PASS] Time=6715000 Data=e3
+[READ PASS] Time=6729000 Data=19
+[READ PASS] Time=6743000 Data=77
+[READ PASS] Time=6757000 Data=67
+[READ PASS] Time=6855000 Data=66
+[READ PASS] Time=6883000 Data=d4
+[READ PASS] Time=6911000 Data=a2
+[READ PASS] Time=6925000 Data=61
+[READ PASS] Time=6939000 Data=7b
+[READ PASS] Time=6953000 Data=65
+[READ PASS] Time=7009000 Data=d1
+[READ PASS] Time=7037000 Data=d6
+[READ PASS] Time=7051000 Data=73
+[READ PASS] Time=7093000 Data=ee
+[READ PASS] Time=7135000 Data=28
+[READ PASS] Time=7219000 Data=aa
+[READ PASS] Time=7233000 Data=9f
+[READ PASS] Time=7275000 Data=47
+[READ PASS] Time=7303000 Data=a5
+[READ PASS] Time=7317000 Data=79
+[READ PASS] Time=7331000 Data=83
+[READ PASS] Time=7345000 Data=dd
+[READ PASS] Time=7359000 Data=a6
+[READ PASS] Time=7373000 Data=3b
+[READ PASS] Time=7401000 Data=af
+[READ PASS] Time=7429000 Data=83
+[READ PASS] Time=7443000 Data=f1
+[READ PASS] Time=7457000 Data=ee
+[READ PASS] Time=7499000 Data=d6
+[READ PASS] Time=7513000 Data=49
+[READ PASS] Time=7527000 Data=20
+[READ PASS] Time=7555000 Data=54
+[READ PASS] Time=7597000 Data=ca
+[READ PASS] Time=7611000 Data=0a
+[READ PASS] Time=7639000 Data=eb
+[READ PASS] Time=7653000 Data=b1
+[READ PASS] Time=7667000 Data=c4
+[READ PASS] Time=7681000 Data=d3
+[READ PASS] Time=7695000 Data=a1
+[READ PASS] Time=7709000 Data=f1
+[READ PASS] Time=7751000 Data=42
+[READ PASS] Time=7765000 Data=16
+[READ PASS] Time=7821000 Data=bf
+[READ PASS] Time=7849000 Data=a9
+[READ PASS] Time=7891000 Data=f3
+[READ PASS] Time=7961000 Data=de
+[READ PASS] Time=7975000 Data=11
+[READ PASS] Time=7989000 Data=23
+[READ PASS] Time=8003000 Data=0e
+[READ PASS] Time=8017000 Data=22
+[READ PASS] Time=8031000 Data=17
+[READ PASS] Time=8101000 Data=54
+[READ PASS] Time=8115000 Data=b1
+[READ PASS] Time=8143000 Data=72
+[READ PASS] Time=8157000 Data=ca
+[READ PASS] Time=8185000 Data=67
+[READ PASS] Time=8213000 Data=90
+[READ PASS] Time=8241000 Data=9d
+[READ PASS] Time=8269000 Data=de
+[READ PASS] Time=8297000 Data=95
+[READ PASS] Time=8311000 Data=83
+[READ PASS] Time=8339000 Data=17
+[READ PASS] Time=8367000 Data=88
+[READ PASS] Time=8381000 Data=2c
+[READ PASS] Time=8395000 Data=3c
+[READ PASS] Time=8409000 Data=99
+[READ PASS] Time=8423000 Data=31
+[READ PASS] Time=8451000 Data=64
+[READ PASS] Time=8507000 Data=2b
+[READ PASS] Time=8521000 Data=f0
+[READ PASS] Time=8535000 Data=37
+[READ PASS] Time=8605000 Data=e3
+[READ PASS] Time=8619000 Data=e4
+[READ PASS] Time=8633000 Data=61
+[READ PASS] Time=8675000 Data=e7
+[READ PASS] Time=8717000 Data=5e
+[READ PASS] Time=8731000 Data=ac
+[READ PASS] Time=8759000 Data=66
+[READ PASS] Time=8787000 Data=08
+[READ PASS] Time=8801000 Data=17
+[READ PASS] Time=8857000 Data=a3
+[READ PASS] Time=8871000 Data=90
+[READ PASS] Time=8927000 Data=cf
+[READ PASS] Time=8941000 Data=95
+[READ PASS] Time=8955000 Data=b3
+[READ PASS] Time=8969000 Data=0c
+[READ PASS] Time=8983000 Data=6d
+[READ PASS] Time=8997000 Data=2d
+[READ PASS] Time=9011000 Data=4d
+[READ PASS] Time=9025000 Data=f3
+[READ PASS] Time=9039000 Data=f0
+[READ PASS] Time=9067000 Data=be
+[READ PASS] Time=9081000 Data=62
+[READ PASS] Time=9123000 Data=8f
+[READ PASS] Time=9151000 Data=67
+[READ PASS] Time=9179000 Data=f3
+[READ PASS] Time=9193000 Data=cb
+[READ PASS] Time=9235000 Data=d4
+[READ PASS] Time=9249000 Data=b3
+[READ PASS] Time=9263000 Data=ae
+[READ PASS] Time=9277000 Data=fc
+[READ PASS] Time=9291000 Data=a3
+[READ PASS] Time=9305000 Data=f6
+[READ PASS] Time=9319000 Data=a4
+[READ PASS] Time=9347000 Data=8a
+[READ PASS] Time=9375000 Data=13
+[READ PASS] Time=9389000 Data=1a
+[READ PASS] Time=9403000 Data=07
+[READ PASS] Time=9417000 Data=15
+[READ PASS] Time=9431000 Data=45
+[READ PASS] Time=9445000 Data=90
+[READ PASS] Time=9459000 Data=35
+[READ PASS] Time=9473000 Data=7a
+[READ PASS] Time=9487000 Data=88
+[READ PASS] Time=9501000 Data=ba
+[READ PASS] Time=9529000 Data=f3
+[READ PASS] Time=9543000 Data=53
+[READ PASS] Time=9571000 Data=96
+[READ PASS] Time=9585000 Data=48
+[READ PASS] Time=9613000 Data=62
+[READ PASS] Time=9641000 Data=e8
+[READ PASS] Time=9655000 Data=ae
+[READ PASS] Time=9683000 Data=0b
+[READ PASS] Time=9697000 Data=e6
+[READ PASS] Time=9711000 Data=1e
+[READ PASS] Time=9739000 Data=ee
+[READ PASS] Time=9753000 Data=c1
+[READ PASS] Time=9767000 Data=13
+[READ PASS] Time=9781000 Data=59
+[READ PASS] Time=9795000 Data=97
+[READ PASS] Time=9823000 Data=5c
+[READ PASS] Time=9837000 Data=e5
+[READ PASS] Time=9865000 Data=47
+[READ PASS] Time=9893000 Data=81
+[READ PASS] Time=9907000 Data=1f
+[READ PASS] Time=9921000 Data=02
+[READ PASS] Time=9949000 Data=e4
+[READ PASS] Time=9963000 Data=8f
+[READ PASS] Time=9977000 Data=8a
+[READ PASS] Time=9991000 Data=fe
+[READ PASS] Time=10019000 Data=a8
+[READ PASS] Time=10033000 Data=b5
+[READ PASS] Time=10047000 Data=ab
+[READ PASS] Time=10075000 Data=d6
+[READ PASS] Time=10089000 Data=a3
+[READ PASS] Time=10103000 Data=17
+[READ PASS] Time=10117000 Data=b9
+[READ PASS] Time=10131000 Data=f2
+
+PHASE 2: DRAIN REMAINING DATA
+[READ PASS] Time=10201000 Data=4b
+[READ PASS] Time=10215000 Data=dd
+[READ PASS] Time=10229000 Data=50
+[READ PASS] Time=10243000 Data=c8
+[READ PASS] Time=10257000 Data=ad
+[READ PASS] Time=10271000 Data=70
+[READ PASS] Time=10285000 Data=b6
+[READ PASS] Time=10299000 Data=ab
+[READ PASS] Time=10313000 Data=21
+[READ PASS] Time=10327000 Data=de
+[READ PASS] Time=10341000 Data=20
+[READ PASS] Time=10355000 Data=4d
+[READ PASS] Time=10369000 Data=f4
+
+----------------------------------
+ RANDOM TEST SUMMARY
+----------------------------------
+Random seed     : 100
+Accepted writes : 453
+Accepted reads  : 453
+Maximum queue   : 16
+Remaining queue : 0
+Errors          : 0
+RESULT: RANDOM TEST PASSED
+----------------------------------
+
+==================================
+ ASYNCHRONOUS FIFO FUNCTIONAL COVERAGE
+==================================
+Write coverage : 100.00%
+Read coverage  : 100.00%
+Overall coverage : 100.00%
+==================================
+Simulation complete via $finish(1) at time 10430 NS + 0
+./tb/tb_async_fifo_random.sv:358         $finish;
+xcelium> exit
+xmsim: *N,COVCGN: Coverage configuration file command "set_covergroup -new_instance_reporting" can be specified to improve the scoping and naming of covergroup instances. It may be noted that subsequent merging of a coverage database saved with this command and a coverage database saved without this command is not allowed.
+xmsim: *W,CGDEFN: Default name "tb_async_fifo_random.fifo_cov.write_coverage" will be generated for covergroup instance "write_coverage" as the name of the covergroup instance is not specified explicitly: ./tb/coverage/async_fifo_coverage.sv, 176.
+xmsim: *W,CGDEFN: Default name "tb_async_fifo_random.fifo_cov.read_coverage" will be generated for covergroup instance "read_coverage" as the name of the covergroup instance is not specified explicitly: ./tb/coverage/async_fifo_coverage.sv, 177.
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  tb_async_fifo_random(tb_async_fifo_random)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_41c47f1a_76eccd13.ucm (reused)
+  data               :  ./cov_work/scope/test/icc_41c47f1a_76eccd13.ucd
+TOOL:	xrun(64)	20.09-s012: Exiting on Dec 19, 2026 at 16:00:25 IST  (total: 00:00:01)

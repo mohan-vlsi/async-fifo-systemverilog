@@ -1,0 +1,101 @@
+xrun(64): 20.09-s012: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	20.09-s012: Started on Dec 19, 2026 at 15:43:37 IST
+xrun
+	-64bit
+	-sv
+	-access +rwc
+	-top tb_async_fifo_reset
+	rtl/async_fifo_sync.sv
+	rtl/async_fifo_memory.sv
+	rtl/async_fifo.sv
+	tb/tb_async_fifo_reset.sv
+	-logfile results/reset_test.log
+Recompiling... reason: file './tb/tb_async_fifo_reset.sv' is newer than expected.
+	expected: Sat Dec 19 15:22:21 2026
+	actual:   Sat Dec 19 15:24:48 2026
+file: tb/tb_async_fifo_reset.sv
+	module worklib.tb_async_fifo_reset:sv
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_async_fifo_reset
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.tb_async_fifo_reset:sv <0x332e93c0>
+			streams:  18, words: 46732
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 5       4
+		Registers:              47      44
+		Scalar wires:           17       -
+		Vectored wires:         20       -
+		Always blocks:          10       9
+		Initial blocks:          4       4
+		Cont. assignments:      12      11
+		Pseudo assignments:     19      19
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_async_fifo_reset:sv
+Loading snapshot worklib.tb_async_fifo_reset:sv .................... Done
+SVSEED default: 1
+xmsim: *W,RNDXCELON: A newer version of the SystemVerilog constraint solver is being used which has better support for array-solving, new solve-order mechanism, and seed stability enhancements..
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /cad/XCELIUM2009/tools/xcelium/files/xmsimrc
+xcelium> run
+
+========================================
+ ASYNCHRONOUS FIFO RESET TEST STARTED
+========================================
+
+PHASE 1: INITIAL RESET
+[PASS] FIFO reset state verified
+
+PHASE 2: RESET WITH STORED DATA
+[WRITE PASS] Data=11
+[WRITE PASS] Data=22
+[WRITE PASS] Data=33
+[WRITE PASS] Data=44
+[WRITE PASS] Data=55
+[PASS] FIFO contains data before reset
+[PASS] FIFO reset state verified
+[PASS] Old FIFO data discarded after reset
+
+PHASE 3: RESET DURING WRITE TRAFFIC
+[INFO] Write traffic active: wr_en=1
+[PASS] FIFO reset state verified
+
+PHASE 4: RESET DURING READ TRAFFIC
+[WRITE PASS] Data=a1
+[WRITE PASS] Data=b2
+[WRITE PASS] Data=c3
+[WRITE PASS] Data=d4
+[WRITE PASS] Data=e5
+[WRITE PASS] Data=f6
+[INFO] Read traffic active: rd_en=1
+[PASS] FIFO reset state verified
+
+PHASE 5: POST-RESET WRITE AND READ
+[WRITE PASS] Data=10
+[WRITE PASS] Data=20
+[WRITE PASS] Data=30
+[WRITE PASS] Data=40
+[READ PASS] Expected=10 Actual=10
+[READ PASS] Expected=20 Actual=20
+[READ PASS] Expected=30 Actual=30
+[READ PASS] Expected=40 Actual=40
+[PASS] FIFO returned to empty state
+
+========================================
+ RESET TEST SUMMARY
+========================================
+Successful checks : 7
+Errors            : 0
+RESULT: RESET TEST PASSED
+========================================
+Simulation complete via $finish(1) at time 1136 NS + 0
+./tb/tb_async_fifo_reset.sv:459         $finish;
+xcelium> exit
+TOOL:	xrun(64)	20.09-s012: Exiting on Dec 19, 2026 at 15:43:44 IST  (total: 00:00:07)
