@@ -13,7 +13,6 @@ cov_work/
 .Xil/
 *.jou
 *.str
-*.log
 *.cache/
 *.hw/
 *.ip_user_files/
