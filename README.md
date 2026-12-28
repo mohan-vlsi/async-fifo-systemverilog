@@ -30,7 +30,8 @@ async-fifo-systemverilog/
 │   ├── async_fifo.sv
 │   ├── async_fifo_sync.sv
 │   ├── async_fifo_memory.sv
-│   ├── fifosch.png
+│   ├── fifoschematic.png
+│   ├── mermaid-diagram.png
 │   └── schematic.pdf
 ├── tb/
 │   ├── tb_async_fifo.sv
