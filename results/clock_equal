@@ -1,0 +1,91 @@
+xrun(64): 20.09-s012: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	20.09-s012: Started on Dec 19, 2026 at 16:28:59 IST
+xrun
+	-64bit
+	-sv
+	-access +rwc
+	-top tb_async_fifo_clock_variation
+	+define+FIFO_WR_CLK_PERIOD=10+FIFO_RD_CLK_PERIOD=10
+	rtl/async_fifo_sync.sv
+	rtl/async_fifo_memory.sv
+	rtl/async_fifo.sv
+	tb/assertions/async_fifo_gray_assertions.sv
+	tb/tb_async_fifo_clock_variation.sv
+	-logfile results/clock_equal.log
+file: tb/tb_async_fifo_clock_variation.sv
+                    expected_queue.pop_front();
+                                           |
+xmvlog: *W,FUNTSK (tb/tb_async_fifo_clock_variation.sv,182|43): function called as a task without void'().
+	module worklib.tb_async_fifo_clock_variation:sv
+		errors: 0, warnings: 1
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_async_fifo_clock_variation
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.tb_async_fifo_clock_variation:sv <0x255833a2>
+			streams:  27, words: 37195
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 6       5
+		Registers:              72      69
+		Scalar wires:           25       -
+		Vectored wires:         22       -
+		Named events:            4       4
+		Always blocks:          30      29
+		Initial blocks:          9       9
+		Cont. assignments:      12      11
+		Pseudo assignments:     25      25
+		Assertions:              4       4
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_async_fifo_clock_variation:sv
+Loading snapshot worklib.tb_async_fifo_clock_variation:sv .................... Done
+SVSEED default: 1
+xmsim: *W,RNDXCELON: A newer version of the SystemVerilog constraint solver is being used which has better support for array-solving, new solve-order mechanism, and seed stability enhancements..
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /cad/XCELIUM2009/tools/xcelium/files/xmsimrc
+xcelium> run
+
+======================================
+ FIFO CLOCK VARIATION TEST
+======================================
+DATA_WIDTH       = 8
+FIFO DEPTH       = 16
+ADDR_WIDTH       = 4
+PTR_WIDTH        = 5
+Write clock period = 10000 ns
+Read clock period  = 10000 ns
+Write frequency    = 100.00 MHz
+Read frequency     = 100.00 MHz
+
+[PHASE 1] Reset completed
+
+[PHASE 2] Simultaneous read/write traffic started
+[PHASE 2] Traffic stopped
+
+[PHASE 3] Draining FIFO
+
+======================================
+ CLOCK VARIATION TEST SUMMARY
+======================================
+Write clock period = 0.01 ns
+Read clock period  = 0.01 ns
+Accepted writes    : 1999
+Accepted reads     : 1999
+Maximum queue size : 4
+Remaining queue    : 0
+Blocked writes     : 0
+Blocked reads      : 4
+Errors             : 0
+
+RESULT: CLOCK VARIATION TEST PASSED
+======================================
+
+Simulation complete via $finish(1) at time 20186 NS + 0
+./tb/tb_async_fifo_clock_variation.sv:338         $finish;
+xcelium> exit
+TOOL:	xrun(64)	20.09-s012: Exiting on Dec 19, 2026 at 16:29:02 IST  (total: 00:00:03)
