@@ -1,6 +1,5 @@
 
 `timescale 1ns/1ps
-
 module tb_async_fifo;
 
     parameter DATA_WIDTH = 8;
