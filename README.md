@@ -188,4 +188,4 @@ No common Makefile or simulator run script is currently included. Use the compil
 
 **Mohan Meesala**
 
-VLSI | RTL Design | Design Verification
+MTech VLSI | RTL Design | Design Verification
