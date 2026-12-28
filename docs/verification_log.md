@@ -19,7 +19,7 @@ Reported errors: 0
 Simulation finish time: 630 ns
 Overall status: PASS
 
-RANDOMIZED CONCURRENT VERIFICATION
+RANDOMIZED CONCURRENT VERIFICATION :
 
 Simulator: Cadence Xcelium 20.09-s012
 FIFO width: 8 bits
